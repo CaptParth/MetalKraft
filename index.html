@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>MetalKraft — Home</title>
+
+    <!-- Locomotive CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css"
+    />
+
+    <!-- Inter font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="index.html" class="brand" aria-label="MetalKraft">
+          <div class="logo">MK</div>
+          <div class="title">
+            METAL<span style="color: var(--accent)">KRAFT</span>
+          </div>
+        </a>
+
+        <nav class="main-nav">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="services.html">About</a>
+          <a class="nav-link" href="our-work.html">Services</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+          <a class="cta-quote nav-link" href="contact.html">Get Quote</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- progress bar -->
+    <div id="progressWrap"><div id="progress"></div></div>
+
+    <!-- Locomotive scroll container -->
+    <main data-scroll-container>
+      <!-- HERO -->
+      <section class="hero" data-scroll-section>
+        <div class="hero-inner">
+          <div>
+            <div class="hero-badge">Built for security & style</div>
+            <h1 class="hero-title">
+              Custom Metal
+              <span style="color: var(--accent)">Grills, Gates &</span> Shutters
+            </h1>
+            <p class="lead">
+              Durable, precision-welded solutions for homes and businesses.
+              Engineered to last. Finished to impress.
+            </p>
+            <div class="hero-actions">
+              <a href="contact.html" class="btn">Request a Quote</a>
+              <a href="our-work.html" class="btn-ghost">See Our Work</a>
+            </div>
+          </div>
+
+          <div class="hero-media" data-scroll data-scroll-speed="1.2">
+            <img
+              src="https://source.unsplash.com/1200x900/?metalwork,workshop"
+              alt="metal work"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- HEADLINE / USP -->
+      <section class="section-slim" data-scroll-section>
+        <div class="headline-block">
+          <div>
+            <h2>
+              Adjective <br />
+              <strong>HEADLINE</strong>
+            </h2>
+            <p class="usp">
+              We craft durable metal solutions—measured, fabricated, and
+              installed with care. Our finishes are weatherproof and built to
+              last.
+            </p>
+          </div>
+          <div>
+            <p class="usp">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis a
+              eros id urna ultricies feugiat.
+            </p>
+            <img
+              src="https://source.unsplash.com/800x600/?gate,metal"
+              style="width: 100%; border-radius: 12px; margin-top: 12px"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES - Horizontal pinned scroll -->
+      <section class="services-section" data-scroll-section>
+        <div class="services-pin-wrap">
+          <!-- container that will be pinned and scrolled horizontally -->
+          <div class="services-inner" id="servicesInner">
+            <!-- repeat service cards -->
+            <div class="service-card">
+              <h4>Window & Balcony Grills</h4>
+              <p>Custom patterns, powder coating, child-safe spacing.</p>
+            </div>
+            <div class="service-card">
+              <h4>Roller Shutters</h4>
+              <p>Manual & motorized shutters for shopfronts and warehouses.</p>
+            </div>
+            <div class="service-card">
+              <h4>Gates & Railings</h4>
+              <p>
+                Swinging/sliding gates, laser cut designs and robust hardware.
+              </p>
+            </div>
+            <div class="service-card">
+              <h4>Staircases & Platforms</h4>
+              <p>
+                Industrial-grade fabrication for stairs, mezzanines & balconies.
+              </p>
+            </div>
+            <div class="service-card">
+              <h4>Custom Works</h4>
+              <p>Unique ornamental and functional metalwork to spec.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BIG BLACK HEADLINE -->
+      <section class="section-slim" data-scroll-section>
+        <div
+          style="
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+            padding: 48px 0;
+          "
+        >
+          <h2 style="font-size: 48px; font-weight: 900">HEADLINE</h2>
+        </div>
+      </section>
+
+      <!-- OUR WORK -->
+      <section class="work-section" data-scroll-section>
+        <div class="work-grid">
+          <!-- card 1 -->
+          <div
+            class="work-card"
+            data-id="1"
+            data-title="Balcony Grill - Thane"
+            data-desc="Custom balcony grill finished in powder coat."
+          >
+            <img
+              src="https://source.unsplash.com/1200x800/?balcony,grill"
+              alt=""
+            />
+            <div class="work-overlay">
+              <div style="font-weight: 800">Balcony Grill</div>
+              <div style="color: var(--muted)">Thane — Click to view</div>
+            </div>
+          </div>
+
+          <!-- card 2 -->
+          <div
+            class="work-card"
+            data-id="2"
+            data-title="Shop Shutter - Dombivli"
+            data-desc="Motorized roller shutter with security locking."
+          >
+            <img
+              src="https://source.unsplash.com/1200x800/?roller,shutter"
+              alt=""
+            />
+            <div class="work-overlay">
+              <div style="font-weight: 800">Shop Shutter</div>
+              <div style="color: var(--muted)">Dombivli — Click to view</div>
+            </div>
+          </div>
+
+          <!-- card 3 -->
+          <div
+            class="work-card"
+            data-id="3"
+            data-title="Ornate Gate - Kalyan"
+            data-desc="Laser-cut pattern with galvanization and powder coat."
+          >
+            <img
+              src="https://source.unsplash.com/1200x800/?gate,metal,ornate"
+              alt=""
+            />
+            <div class="work-overlay">
+              <div style="font-weight: 800">Ornate Gate</div>
+              <div style="color: var(--muted)">Kalyan — Click to view</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section class="testimonials" data-scroll-section>
+        <div class="test-grid">
+          <div class="test-card">
+            "Great workmanship and on-time installation." — Ramesh
+          </div>
+          <div class="test-card">
+            "Friendly team and neat finish." — Sangeeta
+          </div>
+          <div class="test-card">
+            "Strong & stylish — highly recommended." — Ajay
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact teaser -->
+      <section class="contact-tease" data-scroll-section>
+        <div class="contact-box">
+          <div>
+            <h3>Need grills, gates or shutters?</h3>
+            <p class="muted">
+              Share measurements or book a site visit. We’ll advise the best
+              materials and finishes for your budget.
+            </p>
+          </div>
+          <a class="btn" href="contact.html">Get a Quote</a>
+        </div>
+      </section>
+
+      <footer class="site-footer" data-scroll-section>
+        <div
+          style="
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+          "
+        >
+          <div class="muted">© <span id="year"></span> MetalKraft</div>
+          <div class="muted">Dombivli, Maharashtra · +91 993-538-0579</div>
+        </div>
+      </footer>
+    </main>
+
+    <!-- Modal (hidden) -->
+    <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+      <div class="modal" id="modalCard" role="dialog" aria-modal="true">
+        <button
+          id="modalClose"
+          style="
+            float: right;
+            background: none;
+            border: 0;
+            color: var(--muted);
+            font-weight: 700;
+            cursor: pointer;
+          "
+        >
+          Close ×
+        </button>
+        <h3 id="modalTitle"></h3>
+        <img id="modalImg" src="" alt="" />
+        <p id="modalDesc" style="color: var(--muted)"></p>
+      </div>
+    </div>
+
+    <!-- GSAP + ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <!-- Locomotive Scroll -->
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
